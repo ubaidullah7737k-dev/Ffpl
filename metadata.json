@@ -1,0 +1,6 @@
+{
+  "name": "FF Aim Trainer",
+  "description": "Free Fire Aim Practice and Sensitivity Trainer",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
